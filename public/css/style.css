@@ -1,0 +1,48 @@
+body {
+    background-image: url('../imagenes/FCORPLLEE.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.3); /* Blanco transparente */
+    backdrop-filter: blur(10px); /* Difumina el fondo */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); /* Sombra */
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.table-transparente {
+    background-color: rgba(255, 255, 255, 0.2); /* Fondo transparente */
+    backdrop-filter: blur(8px); /* Difuminado de fondo */
+    border-radius: 12px;
+    overflow: hidden;
+    
+}
+
+/* Normal: transparente */
+.table-transparente th,
+.table-transparente td {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.table-transparente tr:not(.table-success) td {
+    background-color: rgba(255, 255, 255, 0); /* Totalmente transparente */
+}
+
+/* Opcional: bordes suaves para toda la tabla */
+.table-responsive {
+    border-radius: 12px;
+    overflow: hidden;
+    
+}
+
+.form-label {
+    color: #ffffff; /* Blanco */
+}
